@@ -9,7 +9,10 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.agendadb.HelloController" spacing="10" alignment="CENTER">
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.agendadb.HelloController"
+      spacing="10" alignment="CENTER">
+
     <Label fx:id="welcomeText" text="Agenda DB" />
 
     <HBox spacing="10">

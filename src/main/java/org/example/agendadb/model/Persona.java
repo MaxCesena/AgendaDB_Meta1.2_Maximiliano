@@ -1,6 +1,7 @@
-package org.example.agendadb;
+package org.example.agendadb.model;
 
 import javafx.beans.property.*;
+
 public class Persona {
     private final IntegerProperty id;
     private final StringProperty nombre;
